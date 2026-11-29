@@ -1,0 +1,8 @@
+// Problem: Lucky Number Game
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/viewsolution/87112349
+// Solved on: 2026-11-29T03:20:12.481Z
+
+// source not captured automatically - open the solution page and copy it manually
