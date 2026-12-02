@@ -3,7 +3,7 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/DSAMONDAY031/problems/CHRIDE
-// Solved on: 2026-12-02T01:50:18.806Z
+// Solved on: 2026-12-02T02:23:13.922Z
 
 /*Author SungJinWoo18*/
 
