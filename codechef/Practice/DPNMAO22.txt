@@ -1,0 +1,8 @@
+// Problem: DPNMAO22
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY031/problems/DPNMAO22
+// Solved on: 2026-12-02T01:50:29.911Z
+
+# cook your dish here
